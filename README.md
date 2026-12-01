@@ -4,7 +4,7 @@
 
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=700&color=22D3EE&center=true&vCenter=true&width=700&lines=BACK-END+DEVELOPER+IN+PROGRESS;Transformando+ideias+em+c%C3%B3digo;Building+%26+Learning+Every+Day;while(alive)+%7B+keepLearning();+%7D" alt="Texto animado"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=700&color=22D3EE&center=true&vCenter=true&width=700&lines=DESENVOLVEDOR+BACK-END+EM+FORMA%C3%87%C3%83O;Transformando+ideias+em+c%C3%B3digo;Construindo+e+aprendendo+todo+dia;while(alive)+%7B+keepLearning();+%7D" alt="Texto animado"/>
 
   <br/><br/>
 
@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/LuizGustavo139">
-    <img src="https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Seguir-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub"/>
   </a>
 
   <br/><br/>
@@ -21,33 +21,33 @@
 
 </div>
 
-## > whoami
+## > quem_sou_eu
 
 <img align="right" width="500" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animação de programação"/>
 
 ```python
 class LuizGustavo:
     def __init__(self):
-        self.name = "Luiz Gustavo"
-        self.role = "Back-End Developer in Progress"
-        self.languages = [
+        self.nome = "Luiz Gustavo"
+        self.funcao = "Desenvolvedor Back-End em Formação"
+        self.linguagens = [
             "Python",
             "JavaScript",
             "Java"
         ]
-        self.database = ["MySQL"]
-        self.tools = [
+        self.banco_de_dados = ["MySQL"]
+        self.ferramentas = [
             "Git",
             "GitHub",
             "Linux"
         ]
 
-    def motto(self):
-        return "Learn. Build. Improve."
+    def lema(self):
+        return "Aprender. Construir. Melhorar."
 
 
-me = LuizGustavo()
-print(me.motto())
+eu = LuizGustavo()
+print(eu.lema())
 ```
 
 <br clear="right"/>
@@ -56,7 +56,7 @@ Atualmente, estou focado em evoluir minhas habilidades em desenvolvimento Back-E
 
 ---
 
-## > tech_stack
+## > tecnologias
 
 <div align="center">
 
@@ -71,7 +71,7 @@ Atualmente, estou focado em evoluir minhas habilidades em desenvolvimento Back-E
 
 </div>
 
-## > github_stats
+## > estatisticas_github
 
 <div align="center">
 
@@ -85,7 +85,7 @@ Atualmente, estou focado em evoluir minhas habilidades em desenvolvimento Back-E
 
 </div>
 
-## > 3d_contributions
+## > contribuicoes_3d
 
 <div align="center">
 
@@ -105,7 +105,7 @@ Atualmente, estou focado em evoluir minhas habilidades em desenvolvimento Back-E
 
 </div>
 
-## > current_mission
+## > missao_atual
 
 - Desenvolver projetos que resolvam problemas reais.
 - Evoluir na lógica de programação e no desenvolvimento Back-End.
@@ -113,20 +113,20 @@ Atualmente, estou focado em evoluir minhas habilidades em desenvolvimento Back-E
 - Aplicar boas práticas e escrever código limpo.
 - Explorar novas tecnologias e compartilhar minha evolução.
 
-## > featured_projects
+## > projetos_em_destaque
 
 <div align="center">
 
   <a href="https://github.com/LuizGustavo139?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_My_Repositories-22D3EE?style=for-the-badge&logo=github&logoColor=0D1117" alt="Explorar repositórios"/>
+    <img src="https://img.shields.io/badge/Explorar_Meus_Reposit%C3%B3rios-22D3EE?style=for-the-badge&logo=github&logoColor=0D1117" alt="Explorar repositórios"/>
   </a>
 
 </div>
 
-
+<div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:102A43,100:0D1117&height=120&section=footer" width="100%" alt="Rodapé com gradiente"/>
 
-  <sub>Building my future, one commit at a time.</sub>
+  <sub>Construindo meu futuro, um commit por vez.</sub>
 
 </div>
