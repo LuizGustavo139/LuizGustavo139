@@ -32,10 +32,9 @@ class LuizGustavo:
         self.funcao = "Desenvolvedor Back-End em Formação"
         self.linguagens = [
             "Python",
-            "JavaScript",
-            "Java"
+            "JavaScript"
         ]
-        self.banco_de_dados = ["MySQL"]
+        self.banco_de_dados = ["PostgreSQL"]
         self.ferramentas = [
             "Git",
             "GitHub",
