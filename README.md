@@ -37,8 +37,7 @@ class LuizGustavo:
         self.banco_de_dados = ["PostgreSQL"]
         self.ferramentas = [
             "Git",
-            "GitHub",
-            "Linux"
+            "GitHub"
         ]
 
     def lema(self):
