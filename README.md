@@ -58,14 +58,13 @@ Atualmente, estou focado em evoluir minhas habilidades em desenvolvimento Back-E
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=python,js,java,mysql,git,github,linux,vscode&theme=dark" alt="Tecnologias e ferramentas"/>
+    <img src="https://skillicons.dev/icons?i=python,js,postgres,git,github,vscode&theme=dark" alt="Tecnologias e ferramentas"/>
 
   <br/><br/>
 
   <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=22D3EE" alt="Python"/>
   <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java"/>
-  <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL"/>
+    <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"/>
 
 </div>
 
