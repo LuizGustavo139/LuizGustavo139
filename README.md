@@ -1,6 +1,6 @@
 <div align="center">
 
-    <img src="banner.svg?v=2" width="100%" alt="Luiz Gustavo — Desenvolvedor Back-End"/>
+<img src="banner.svg?v=2" width="100%" alt="Luiz Gustavo — Desenvolvedor Back-End"/>
 
   <br/>
 
@@ -58,7 +58,7 @@ Atualmente, estou focado em evoluir minhas habilidades em desenvolvimento Back-E
 
 <div align="center">
 
-    <img src="https://skillicons.dev/icons?i=python,js,postgres,git,github,vscode&theme=dark" alt="Tecnologias e ferramentas"/>
+<img src="https://skillicons.dev/icons?i=python,js,postgres,git,github,vscode&theme=dark" alt="Tecnologias e ferramentas"/>
 
   <br/><br/>
 
