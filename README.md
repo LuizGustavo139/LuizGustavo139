@@ -4,8 +4,8 @@
 
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=700&color=22D3EE&center=true&vCenter=true&width=700&lines=DESENVOLVEDOR+BACK-END+EM+FORMA%C3%87%C3%83O;Transformando+ideias+em+c%C3%B3digo;Construindo+e+aprendendo+todo+dia;while(alive)+%7B+keepLearning();+%7D" alt="Texto animado"/>
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=700&color=8A8A8A&center=true&vCenter=true&width=700&lines=Transformando+ideias+em+c%C3%B3digo;Construindo+e+aprendendo+todo+dia;while(alive)+%7B+keepLearning()+%7D" alt="Texto animado"/>
+  
   <br/><br/>
 
   <a href="https://www.linkedin.com/in/luiz-gustavo-385564324/">
@@ -17,7 +17,7 @@
 
   <br/><br/>
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=22D3EE" width="100%" alt="Divisor ciano"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=8A8A8A" width="100%" alt="Divisor ciano"/>
 
 </div>
 
